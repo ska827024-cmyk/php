@@ -1,0 +1,20 @@
+- What is oop? What is oop stand for?
+--------------------------------
+main concept of oop:
+1. Encapculation
+2. Inherritence
+3. Polymorphism
+4. Abstraction
+
+-class:
+    -data memebers/ attribute/ properties
+    -method memebers:
+    -constructer:
+        -defaul constructer:
+        -constructer with parameter:
+    -Access Modifier:
+        -public
+        -Protacted
+        -Private
+    
+-object:

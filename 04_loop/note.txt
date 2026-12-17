@@ -1,0 +1,16 @@
+loop : 
+1- For loop 
+    for(start, stop step){
+        stamenets;
+    }
+    
+2- while loop
+
+3- do while loop
+start ;
+do{
+    stamenets;
+    step;
+}while(stop);
+
+4- forech loop

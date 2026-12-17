@@ -1,0 +1,11 @@
+what is function ? 
+
+How namy types of Function : 
+    1. Built in Function : 
+    2. User define function : 
+        - Return Function 
+            . No parameter
+            . Has parameter
+        - Non Return function 
+            . No parameter
+            . Has parameter 

@@ -1,0 +1,5 @@
+operators : 
+Arithic operators :  +,-, *, / , %, **
+Assigment operators : = , +=, -=, /=, *=, %=
+Cpmarison operators : 
+Logical operators : 
